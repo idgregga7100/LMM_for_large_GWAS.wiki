@@ -11,4 +11,6 @@
 3. Run with simulated data
 4. Output analysis steps
 
-## Final testing data: simulated data on class server, compare against baseline output on class server?
+## Final testing data: 
+* simulated data on class server
+* compare against baseline output on class server?
