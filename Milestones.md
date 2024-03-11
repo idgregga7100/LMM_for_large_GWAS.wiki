@@ -9,6 +9,7 @@ milestones
 2- run test data provided by Dr. Wheeler through all tools
 
 3- compare results
+-generate "standard" pipeline for all tools
 -correlations of effect sizes bw tool & plink2
 -measure accuracy
 
@@ -31,10 +32,17 @@ REGENIE (C++): Isadore
 
 PLINK2 (command line): Warwick
 
+#Milestones
+
 | Week      | Notes | Isadore | Taylor | Warwick |
 | --------- | ----- | ------- | ------ | ------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| March 11  |. |. |. |. |
+| March 18  |. |. |. |. |
+| March 25  |. |. |. |. |
+| April 1   |. |. |. |. |
+| April 8.  |. |. |. |. |
+| 
+
 
 
 
