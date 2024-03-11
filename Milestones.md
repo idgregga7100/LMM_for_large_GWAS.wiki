@@ -11,3 +11,11 @@ milestones
 -correlations of effect sizes bw tool & plink2
 -measure accuracy
 
+IG: GWAS experience, R & shell
+
+TF: experience running benchmarks, Python
+
+WP: Python preferred 
+
+
+
