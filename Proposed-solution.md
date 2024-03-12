@@ -29,6 +29,7 @@ We've decided to split up the initial work by tool. Taylor and Isadore will spli
 
 ## Priority:
 1. Installing all tools and getting them working
+  * understanding all input requirements
 2. Generating baseline plink2 GWAS results
 3. Generating GWAS results from new tools
 4. Performing comparison analyses: accuracy measurements, plots
