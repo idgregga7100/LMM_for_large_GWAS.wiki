@@ -24,6 +24,7 @@ This general outline of the method was provided by Dr. Wheeler. We have broken t
 * testing SUGEN from command line: Isadore
 * testing REGENIE from command line: Isadore
 * baseline PLINK2 from command line: Warwick
+
 We've decided to split up the initial work by tool. Taylor and Isadore will split responsibility of the new tools, and Warwick will work on creating the baseline output with plink2.
 
 ## Priority:
