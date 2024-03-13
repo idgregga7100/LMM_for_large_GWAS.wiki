@@ -1,5 +1,3 @@
-# PLINK2.0
-
 ## Installing PLINK2.0
 ##### 1. Download PLINK2.0
 First, check which available plink2 build would be compatible with your operating system [here](https://www.cog-genomics.org/plink/2.0/). If unsure, you can use the **uname** command with the **-a** flag on your terminal to output all available system information:
