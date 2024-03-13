@@ -1,7 +1,3 @@
-
-
-why this project is necessary and what people need to know to assess this project.
-
 # Context
 
 Current standard GWAS approaches, such as linear/logistic regression (as used in PLINK2), exclude individuals not included in a distinct continental cluster, limiting the application of GWAS in diverse populations. Linear mixed models bypass this problem by jointly modeling all genotypes and not requiring categories or continental clusters. However, LMMs are computationally expensive for large datasets, which may limit their use and feasibility.
