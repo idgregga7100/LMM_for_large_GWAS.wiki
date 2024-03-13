@@ -44,10 +44,10 @@ This general outline of the method was provided by Dr. Wheeler. We have broken t
   * compile all our notes on the usability of the tools: user-friendly/intuitive to understand? quality of documentation? other usability factors?
 
 ## Tools delegation:
-* testing BOLT from command line: Taylor https://alkesgroup.broadinstitute.org/BOLT-LMM/BOLT-LMM_manual.html
-* testing SAIGE from command line: Taylor https://saigegit.github.io/SAIGE-doc/
-* testing SUGEN from command line: Isadore https://github.com/dragontaoran/SUGEN#
-* testing REGENIE from command line: Isadore https://rgcgithub.github.io/regenie/
+* testing BOLT from command line: Taylor https://alkesgroup.broadinstitute.org/BOLT-LMM/BOLT-LMM_manual.html takes plink format
+* testing SAIGE from command line: Taylor https://saigegit.github.io/SAIGE-doc/ takes plink format
+* testing SUGEN from command line: Isadore https://github.com/dragontaoran/SUGEN# takes vcfs or plain text genotype info (vcf preferred)
+* testing REGENIE from command line: Isadore https://rgcgithub.github.io/regenie/ takes plink format
 * baseline PLINK2 from command line: Warwick https://www.cog-genomics.org/plink/2.0/
 
 We've decided to split up the initial work by tool. Taylor and Isadore will split responsibility of the new tools, and Warwick will work on creating the baseline output with plink2.
