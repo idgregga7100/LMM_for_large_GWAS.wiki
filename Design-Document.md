@@ -29,6 +29,7 @@ This general outline of the method was provided by Dr. Wheeler. We have broken t
   * plink2 is our baseline software tool and will not include tutorial test data. will take provided plink2 input
   * test data/tutorials will be important for the four new tools to understand what input formats are supported and what output should look like
   * writing shell scripts to document commands used to run all tools
+  * plink format includes three files: bed/bim/fam; fam includes pid, fid, sex; bim includes alleles for each snp; bed is a binary file we don't look at with human eyes
 2. Run with simulated data
   * potentially reformat provided plink2 input files
   * writing shell scripts to document commands used to run all tools
