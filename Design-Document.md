@@ -20,6 +20,18 @@ Current standard GWAS approaches, such as linear/logistic regression (as used in
 
 The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to overcome the limitations of standard linear/logistic regression, but the usability and accuracy of LMM tools in the lab remains untested. This project aims to test four LMM tools to determine if each can be utilized in the lab given current computational resources and how each compares to the currently standard PLINK2 results. Ideally, the project will result in the recommendation of a particular tool for use by the lab.
 
+# Goals and Non-Goals
+
+### Goals
+* Main project goal: Assess usability and accuracy of four LMM tools compared to PLINK2.
+* Verify that each tool can be successfully installed and run on the available class server.
+* Using test data from a simulated admixed population where the true causal SNPs are known, assess the accuracy of each LMM tool.
+* Compare scalability of the tools by measuring runtime and memory usage for a range of sample sizes.
+
+### Non-goals
+* Don't worry about testing all the methods offered within each tool.
+* Don't need to investigate significant hits (SNPs or genes of interest), beyond assessing the performance of the model itself. 
+
 # Proposed Solution
 
 ## General approach:
