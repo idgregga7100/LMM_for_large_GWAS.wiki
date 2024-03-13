@@ -14,6 +14,7 @@ Runcie DE and Crawford L. Fast and flexible linear mixed models for genome-wide 
 
 Gurinovich A et al. Evaluation of GENESIS, SAIGE, REGENIE and fastGWA-GLMM for genome-wide association studies of binary traits in correlated data. Frontiers in Genetics, 22 Sept 2022. https://doi.org/10.3389/fgene.2022.897210
 
+
 # Proposed Solution
 
 ## General approach:
