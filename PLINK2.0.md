@@ -13,3 +13,5 @@ wget https://s3.amazonaws.com/plink2-assets/plink2_linux_x86_64_20240302.zip
 ```
 Note: replace the link here with your desired download link
 
+##### 2. Unzip 
+
