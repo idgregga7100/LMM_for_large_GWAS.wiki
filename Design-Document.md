@@ -40,21 +40,23 @@ The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to
 This general outline of the method was provided by Dr. Wheeler. We have broken this process down into three main steps, with details on what will be required:
 1. Download + install tool, take notes on usage (flags settings etc), test tool tutorial/test data if available
   * plink2 is our baseline software tool and will not include tutorial test data. will take provided plink2 input
-  * test data/tutorials will be important for the four new tools to understand what input formats are supported and what output should look like
+  * test data/tutorials will be important for the four new tools to understand what input formats are supported, what flags are needed, and what output should look like
   * writing shell scripts to document commands used to run all tools
   * plink format includes three files: bed/bim/fam; fam includes pid, fid, sex; bim includes alleles for each snp; bed is a binary file we don't look at with human eyes
+  * running GWAS in the background/learning nohup: could use built-in log file functionality?
 2. Run with simulated data
-  * potentially reformat provided plink2 input files
+  * (Isadore) reformat provided plink2 input files to vcf, subset simulated data for scaling
   * writing shell scripts to document commands used to run all tools
   * record runtime, how many cores used
   * reformat output from all tools to a standard format for ease of running comparison analyses
 3. Develop output analysis pipeline
-  * will need to include five characteristics as outlined in given general outline
-  * calculate accuracy measures eg true positive and false positive rates
-  * generate pairwise-beta vs beta plots
-  * potentially compare any hits, significance levels
+  * will need to include characteristics as outlined in given general outline
+  * calculate accuracy measures eg true positive and false positive rates using simulated data's true betas
+  * generate pairwise beta vs beta plots (GWAS betas vs simulated data's true betas)
+  * potentially compare any hits, significance levels, ensure they show similar patterns and detect equivalent signal
   * create a log file to record/summarize all characteristics
   * compile all our notes on the usability of the tools: user-friendly/intuitive to understand? quality of documentation? other usability factors?
+  * maybe: wrapper script for output analysis
 
 ## Tools delegation:
 * testing BOLT from command line: Taylor https://alkesgroup.broadinstitute.org/BOLT-LMM/BOLT-LMM_manual.html takes plink format
