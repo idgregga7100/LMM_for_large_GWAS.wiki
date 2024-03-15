@@ -16,9 +16,9 @@ Gurinovich A et al. Evaluation of GENESIS, SAIGE, REGENIE and fastGWA-GLMM for g
 
 # Context
 
-Current standard GWAS approaches, such as linear/logistic regression (as used in PLINK2), exclude individuals not included in a distinct continental cluster, limiting the application of GWAS in diverse populations. Linear mixed models bypass this problem by jointly modeling all genotypes and not requiring categories or continental clusters. However, LMMs are computationally expensive for large datasets, which may limit their use and feasibility.
+Current standard GWAS approaches, such as linear/logistic regression (as used in PLINK2), exclude individuals not included in a distinct continental cluster, limiting the application of GWAS in diverse populations. Linear mixed models bypass this problem by jointly modeling all genotypes and not requiring previously determined categories or continental clusters. However, LMMs are computationally expensive for large datasets, which may limit their use and feasibility.
 
-The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to overcome the limitations of standard linear/logistic regression, but the usability and accuracy of LMM tools in the lab remains untested. This project aims to test four LMM tools to determine if each can be utilized in the lab given current computational resources and how each compares to the currently standard PLINK2 results. Ideally, the project will result in the recommendation of a particular tool for use by the lab.
+The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to overcome the limitations of standard linear/logistic regression, but the usability and accuracy of LMM tools in the lab remains untested. This project aims to test four LMM tools to determine if each can be utilized in the lab given current computational resources and compare accuracy using a simulated admixed population where the true causal SNPs are known. PLINK2 will also be utilized to represent the current standard analysis. Ideally, the project will result in the recommendation of a particular LMM tool for use by the lab.
 
 # Goals and Non-Goals
 
@@ -29,7 +29,7 @@ The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to
 * Compare scalability of the tools by measuring runtime and memory usage for a range of sample sizes.
 
 ### Non-goals
-* Don't worry about testing all the methods offered within each tool.
+* Don't worry about testing all the methods offered within each tool. Try to stick with the default or author-recommended parameters where possible.
 * Don't need to investigate significant hits (SNPs or genes of interest), beyond assessing the performance of the model itself. 
 
 # Proposed Solution
