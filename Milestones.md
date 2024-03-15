@@ -1,7 +1,7 @@
 # Milestones
 
 | Week      | Important Dates | Isadore | Taylor | Warwick |
-| --------- | --------------- | ------- | ------ | ------- |
+| --------- | --------- | --------- | --------- | --------- |
 | Week 1<br>(3/11-3/17) | Design Doc Due 3/15 |. |. |. |
 | Week 2<br>(3/18-3/24) | Initial Presentation 3/18 |. |. |. |
 | Week 3<br>(3/25-3/31) | Repo Check #1 3/27 |. |. |. |
