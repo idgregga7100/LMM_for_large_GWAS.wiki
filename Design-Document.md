@@ -31,6 +31,7 @@ The Wheeler lab is interested in expanding their GWAS toolkit to include LMMs to
 ### Non-goals
 * Don't worry about testing all the methods offered within each tool. Try to stick with the default or author-recommended parameters where possible.
 * Don't need to investigate significant hits (SNPs or genes of interest), beyond assessing the performance of the model itself. 
+* There is no need to perform QC on the simulated data.
 
 # Proposed Solution
 
