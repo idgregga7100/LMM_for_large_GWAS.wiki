@@ -2,7 +2,7 @@
 
 | Week      | Important Dates | Isadore | Taylor | Warwick |
 | --------- | --------- | --------- | --------- | --------- |
-| Week 1<br>(3/11-3/17) | Design Doc Due 3/15 |. |. |. |
+| Week 1<br>(3/11-3/17) | Design Doc Due 3/15 | * initialize repo * finalize design doc (overview, proposed solution) * background and tool research * prep initial presentation (implementation) |. |. |
 | Week 2<br>(3/18-3/24) | Initial Presentation 3/18 |. |. |. |
 | Week 3<br>(3/25-3/31) | Repo Check #1 3/27 |. |. |. |
 | Week 4<br>(4/1-4/7) | 5min Progress Presentation 4/3 |. |. |. |
