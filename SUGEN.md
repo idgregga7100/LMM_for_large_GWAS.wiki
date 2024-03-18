@@ -21,3 +21,5 @@ Now the SUGEN script can be called at:
 ```
 /home/igregga/SUGEN-master/SUGEN 
 ```
+
+annoying note! SUGEN doesn't have a --help flag
