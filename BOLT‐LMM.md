@@ -23,7 +23,7 @@ cd BOLT-LMM_v2.4.1/
 ./bolt -h
 ```
 
-*Rating on installation: 4/5 (Not all necessary steps listed in documentation, but easy enough to figure out.)*
+*Rating on installation: 4/5 (Not all necessary steps listed in documentation, but easy enough to figure out. Instructions only included  link and `./bolt` command)*
 
 # Notes on usage
 
