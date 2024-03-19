@@ -15,7 +15,7 @@ Unpack the BOLT-LMM_v2.4.1.tar.gz file:
 tar -xzf BOLT-LMM_v2.4.1.tar.gz
 ```
 
-This creates a directory, `BOLT-LMM_v2.4.1`, that contains the executable. Once inside that directory, it can be called with './bolt'.
+This creates a directory, `BOLT-LMM_v2.4.1`, that contains the executable. Once inside that directory, it can be called with `./bolt`.
 
 To verify the installation was successful, move into the BOLT-LMM_v2.4.1 directory and access the help menu:
 ```
