@@ -51,6 +51,7 @@ Runtime typically scales with MN^1.5.
 
 ## Parameters:
 
+* multi-threading using the `--numThreads` option
 * Automatically compresses/decompresses any .gz in input and output files
 * Genotype
     * `--bfile` or `bed/bim/fam`: input in PLINK binary format (bed/bim/fam)
