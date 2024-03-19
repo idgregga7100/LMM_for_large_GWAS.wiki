@@ -95,6 +95,7 @@ BOLT-LMM association statistics are output in a tab-delimited` --statsFile` file
 * SE: standard error of effect size
 * P_BOLT_LMM_INF: infinitesimal mixed model association test p-value
 * P_BOLT_LMM: non-infinitesimal mixed model association test p-value
+
 Optional additional output. To output chi-square statistics for all association tests (including standard linear regression), set the `--verboseStats` flag.
 
 Estimation of odds ratios
