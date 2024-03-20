@@ -23,3 +23,13 @@ cd bgen
 ./build/test/unit/test_bgen
 ./build/apps/bgenix -g example/example.16bits.bgen -list
 ```
+
+## Conda
+
+if i give up on dependencies (ugh)
+```
+# create new environment
+conda create -n regenie_env -c conda-forge -c bioconda regenie
+# load it
+conda activate regenie_env
+```
