@@ -1,5 +1,9 @@
-## Required dependencies: GCC and BGEN. GCC is installed on class server, the specific BGEN package linked to by REGENIE doesn't seem to be on the server.
-## Installing BGEN: copy/pasting commands from their site https://enkre.net/cgi-bin/code/bgen/dir?ci=trunk
+## Required dependencies: 
+
+GCC and BGEN. GCC is installed on class server, the specific BGEN package linked to by REGENIE doesn't seem to be on the server.
+## Installing BGEN: 
+
+copy/pasting commands from their site https://enkre.net/cgi-bin/code/bgen/dir?ci=trunk
 ```
 # get it
 wget http://code.enkre.net/bgen/tarball/release/bgen.tgz
