@@ -19,14 +19,12 @@ cd bgen
 #Build failed
 # -> task in 'bgen' failed with exit status 1 (run with -v to display more information)
 
-# test it
-./build/test/unit/test_bgen
-./build/apps/bgenix -g example/example.16bits.bgen -list
+#so. conda it is
 ```
 
 ## Conda
 
-if i give up on dependencies (ugh)
+to circumvent installing dependencies. Copy/pasted from REGENIE documentation:
 ```
 # create new environment
 conda create -n regenie_env -c conda-forge -c bioconda regenie
