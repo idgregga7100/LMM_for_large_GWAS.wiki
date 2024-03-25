@@ -33,7 +33,7 @@ You can do this by running the following on the command line:
 ## Usage
 #### I. Linear and logistic/Firth regression with covariates
 ```
--- glm ['[zs](https://www.cog-genomics.org/plink/2.0/other#zstd)'] ['[omit-ref](https://www.cog-genomics.org/plink/2.0/assoc#omit_ref)'] [{[sex | no-x-sex](https://www.cog-genomics.org/plink/2.0/assoc#sex)}] ['[log10](https://www.cog-genomics.org/plink/2.0/assoc#log10)'] ['[pheno-ids](https://www.cog-genomics.org/plink/2.0/assoc#pheno_ids)']
+--glm ['[zs](https://www.cog-genomics.org/plink/2.0/other#zstd)'] ['[omit-ref](https://www.cog-genomics.org/plink/2.0/assoc#omit_ref)'] [{[sex | no-x-sex](https://www.cog-genomics.org/plink/2.0/assoc#sex)}] ['[log10](https://www.cog-genomics.org/plink/2.0/assoc#log10)'] ['[pheno-ids](https://www.cog-genomics.org/plink/2.0/assoc#pheno_ids)']
       [{[genotypic | hethom | dominant | recessive | hetonly](https://www.cog-genomics.org/plink/2.0/assoc#genotypic)}] ['[interaction](https://www.cog-genomics.org/plink/2.0/assoc#interaction)']
       ['[hide-covar](https://www.cog-genomics.org/plink/2.0/assoc#hide_covar)'] ['[skip-invalid-pheno](https://www.cog-genomics.org/plink/2.0/assoc#skip_invalid_pheno)'] ['[allow-no-covars](https://www.cog-genomics.org/plink/2.0/assoc#allow_no_covars)']
       ['[single-prec-cc](https://www.cog-genomics.org/plink/2.0/assoc#single_prec_cc)'] [{[intercept](https://www.cog-genomics.org/plink/2.0/assoc#hide_covar) | [cc-residualize | firth-residualize](https://www.cog-genomics.org/plink/2.0/assoc#residualize)}]
