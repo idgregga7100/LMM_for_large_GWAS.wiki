@@ -43,3 +43,4 @@ conda create -n regenie_env -c conda-forge -c bioconda regenie
 # load it
 conda activate regenie_env
 ```
+Before running REGENIE commands, must load conda env with above activate command
