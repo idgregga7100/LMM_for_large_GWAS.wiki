@@ -30,3 +30,4 @@ annoying note! SUGEN doesn't have a --help flag
 * needs a header line in pheno file, so i need to add that. real quick to do using cat from the command line
 * makes me type out a formula????? ie trait=covariate1+covariate2+...covariatep. what the heck
 * vcf input must be compressed and indexed to their specifications (on their github)
+* needs linear or logistic specified
