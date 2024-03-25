@@ -33,11 +33,12 @@ You can do this by running the following on the command line:
 ## Usage
 #### I. Linear and logistic/Firth regression with covariates
 ```
---glm ['[zs](https://www.cog-genomics.org/plink/2.0/other#zstd)'] ['[omit-ref](https://www.cog-genomics.org/plink/2.0/assoc#omit_ref)'] [{[sex | no-x-sex](https://www.cog-genomics.org/plink/2.0/assoc#sex)}] ['[log10](https://www.cog-genomics.org/plink/2.0/assoc#log10)'] ['[pheno-ids](https://www.cog-genomics.org/plink/2.0/assoc#pheno_ids)']
-      [{[genotypic | hethom | dominant | recessive | hetonly](https://www.cog-genomics.org/plink/2.0/assoc#genotypic)}] ['[interaction](https://www.cog-genomics.org/plink/2.0/assoc#interaction)']
-      ['[hide-covar](https://www.cog-genomics.org/plink/2.0/assoc#hide_covar)'] ['[skip-invalid-pheno](https://www.cog-genomics.org/plink/2.0/assoc#skip_invalid_pheno)'] ['[allow-no-covars](https://www.cog-genomics.org/plink/2.0/assoc#allow_no_covars)']
-      ['[single-prec-cc](https://www.cog-genomics.org/plink/2.0/assoc#single_prec_cc)'] [{[intercept](https://www.cog-genomics.org/plink/2.0/assoc#hide_covar) | [cc-residualize | firth-residualize](https://www.cog-genomics.org/plink/2.0/assoc#residualize)}]
-      [{[no-firth | firth-fallback | firth](https://www.cog-genomics.org/plink/2.0/assoc#no_firth)}] ['[cols=](https://www.cog-genomics.org/plink/2.0/formats#glm_logistic)'<col set desc.>]
-      ['[local-covar=](https://www.cog-genomics.org/plink/2.0/assoc#local_covar)'<file>] ['[local-psam=](https://www.cog-genomics.org/plink/2.0/assoc#local_covar)'<file>]
-      ['[local-pos-cols=](https://www.cog-genomics.org/plink/2.0/assoc#local_pos_cols)'<key col #s> | '[local-pvar=](https://www.cog-genomics.org/plink/2.0/assoc#local_covar)'<file>] ['[local-haps](https://www.cog-genomics.org/plink/2.0/assoc#local_haps)']
-      ['[local-omit-last](https://www.cog-genomics.org/plink/2.0/assoc#local_omit_last)' | '[local-cats=](https://www.cog-genomics.org/plink/2.0/assoc#local_cats)'<cat. ct> | '[local-cats0=](https://www.cog-genomics.org/plink/2.0/assoc#local_cats)'<cat. ct>]
+--glm ['zs'] ['omit-ref'] [{sex | no-x-sex}] ['log10'] ['pheno-ids']
+      [{genotypic | hethom | dominant | recessive | hetonly}] ['interaction']
+      ['hide-covar'] ['skip-invalid-pheno'] ['allow-no-covars']
+      ['single-prec-cc'] [{intercept | cc-residualize | firth-residualize}]
+      [{no-firth | firth-fallback | firth}] ['cols='<col set desc.>]
+      ['local-covar='<file>] ['local-psam='<file>]
+      ['local-pos-cols='<key col #s> | 'local-pvar='<file>] ['local-haps']
+      ['local-omit-last' | 'local-cats='<cat. ct> | 'local-cats0='<cat. ct>]
+
