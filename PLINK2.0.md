@@ -30,7 +30,25 @@ You can do this by running the following on the command line:
 ./plink2 --version
 ```
 
-## Usability Notes
-#### I. General Usage
+## Usage
+#### I. Standard Data Input
+##### Plink 2 Binary
+```
+--pfile <prefix> ['vzs']
+--pgen <filename>
+pgi <filename>
+pvar <filename>
+psam <filename>
+```
+The `--pfile` flag causes the binary fileset **prefix**.pgen + **prefix*.pvar + **prefix**.psam to be referenced, while **--pgen/--pvar--psam** let you name one file at a time. New features supported by these formats include:
+* Reliable tracking of REF vs. ALT alleles
+* Computationally efficient compression of low-MAF variants and high-LD adjacent variant pairs.
+* Phased genotypes
+* Dosages
+* 
+If you want to just convert your data, don't use any other flags besides `--out`:
+```
+plink2 --vcf my.vcf --out binary_fileset
+
 
 
