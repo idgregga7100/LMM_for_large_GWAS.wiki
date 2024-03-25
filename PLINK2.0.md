@@ -41,4 +41,15 @@ You can do this by running the following on the command line:
       ['local-covar='<file>] ['local-psam='<file>]
       ['local-pos-cols='<key col #s> | 'local-pvar='<file>] ['local-haps']
       ['local-omit-last' | 'local-cats='<cat. ct> | 'local-cats0='<cat. ct>]
+--ci <size>
+--condition <variant ID> [{dominant | recessive}] 
+--condition-list <variant ID file> [{dominant | recessive}]
+--parameters <number (s)/range (s)...> 
+--tests ['all'] [number (s) / range(s)...]
+--vif <max VIF>
+--max-corr <val>
+```
+**--glm** is PLINK 2.0's primary association analysis command
+for quantitative phenotypes, **--glm** fits the linear model
+
 
