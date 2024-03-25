@@ -49,3 +49,4 @@ Before running REGENIE commands, must load conda env with above activate command
 * needs to be run in two steps, first step fits a whole genome model?, second step performs the association analysis
 * can activate and deactivate env from inside the run script yay
 * had to read a lot of their 'overview' tab to even understand what the two steps do and i'm still not totally sure
+* need extra commands for binary/cat traits
