@@ -30,26 +30,22 @@ You can do this by running the following on the command line:
 ./plink2 --version
 ```
 
-## Usage
-#### I. Linear and logistic/Firth regression with covariates
+## Notes on Usage
+### Overview
+PLINK2.0 is a software used for genetic analysis using the raw genotype matrix.
+PLINK2.0's `pgen`/`pvar`/`psam` format efficiently stores large-scale genotype datasets. PLINK2.0 also has `pgenlibr` which is an R binding that allows for genotype data reads from a **pgen** file.
+
+#### Convert genetic data into plink format
+The following `--make-pgen` command will convert your **vcf** file into `binary_fileset.{pgen,pvar,pasm}`:
 ```
---glm ['zs'] ['omit-ref'] [{sex | no-x-sex}] ['log10'] ['pheno-ids']
-      [{genotypic | hethom | dominant | recessive | hetonly}] ['interaction']
-      ['hide-covar'] ['skip-invalid-pheno'] ['allow-no-covars']
-      ['single-prec-cc'] [{intercept | cc-residualize | firth-residualize}]
-      [{no-firth | firth-fallback | firth}] ['cols='<col set desc.>]
-      ['local-covar='<file>] ['local-psam='<file>]
-      ['local-pos-cols='<key col #s> | 'local-pvar='<file>] ['local-haps']
-      ['local-omit-last' | 'local-cats='<cat. ct> | 'local-cats0='<cat. ct>]
---ci <size>
---condition <variant ID> [{dominant | recessive}] 
---condition-list <variant ID file> [{dominant | recessive}]
---parameters <number (s)/range (s)...> 
---tests ['all'] [number (s) / range(s)...]
---vif <max VIF>
---max-corr <val>
+plink2 --vcf input.vcf --make-pgen --out binary_fileset
 ```
-**--glm** is PLINK 2.0's primary association analysis command
-for quantitative phenotypes, **--glm** fits the linear model
+If needed, you can convert into PLINK1.9 binary format `bed`/`bim`/`fam` with the `--make-bed` command:
+```
+plink2 --vcf input.vcf --make-bed --out binary_fileset
+
+### GWAS with PLINK2.0
+
+
 
 
