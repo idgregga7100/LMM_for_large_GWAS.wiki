@@ -49,3 +49,4 @@ plink2 --vcf input.vcf --make-bed --out binary_fileset
 
 
 
+
