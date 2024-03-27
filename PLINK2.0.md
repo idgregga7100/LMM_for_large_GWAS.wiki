@@ -43,8 +43,22 @@ plink2 --vcf input.vcf --make-pgen --out binary_fileset
 If needed, you can convert into PLINK1.9 binary format `bed`/`bim`/`fam` with the `--make-bed` command:
 ```
 plink2 --vcf input.vcf --make-bed --out binary_fileset
+```
 
 ### GWAS with PLINK2.0
+#### GWAS of binary/quantitative traits
+A standard quantitative or binary GWAS using genotype in `genotype.{pgen,pvar.zst,psam}`, phenotype in `phenotype.phe.gz`, and covariates in `covariates.phe` would look something like this:
+```
+plink2 \
+  --memory 16000 \
+  --threads 6 \
+  --out out/gwas_sumstats \
+  --keep list_of_individuals_to_keep.ph \ 
+  --pfile genotype vzs \
+  --pheno phenotype.phe.gz \
+  
+
+
 
 
 
