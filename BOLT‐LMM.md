@@ -56,7 +56,7 @@ Runtime typically scales with MN^1.5.
 * Genotype
     * `--bfile` or `bed/bim/fam`: input in PLINK binary format (bed/bim/fam)
     * `--bfile=prefix` if all 3 files have same prefix
-* ~~Reference genetic maps~~
+* ~~Reference genetic maps~~??
 * ~~Inputing SNPs~~
 * ~~X chromosome analysis~~
 * Phenotype
@@ -109,6 +109,9 @@ Estimation of odds ratios
 > 
 > Alternatively, a more sophisticated transformation is described here: http://cnsgenomics.com/shiny/LMOR/
 
+## Exceptions:
 
+* The tool wants genetic coordinates to prevent proximal contamination. Our .bim files don't contain coordinates (have 0s in column 3). Reference genetic maps are available in the tool, but need the build (e.g. hg17, hg18, hg38). What build is our data? Could then use `--geneticMapFile` flag, without which the program gives a warning.
+* By default, the tool is set to allow a maximum of 1000000 SNPs. Our files contain 1656114 SNPs (not an unreasonable number...), which results in an error. To bypass the error, increasing `--maxModelSnps` flag to 2000000, at the expense of computation and potential poor convergence.)
 
 
