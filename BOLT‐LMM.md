@@ -113,5 +113,7 @@ Estimation of odds ratios
 
 * The tool wants genetic coordinates to prevent proximal contamination. Our .bim files don't contain coordinates (have 0s in column 3). Reference genetic maps are available in the tool, but need the build (e.g. hg17, hg18, hg38). What build is our data? Could then use `--geneticMapFile` flag, without which the program gives a warning.
 * By default, the tool is set to allow a maximum of 1000000 SNPs. Our files contain 1656114 SNPs (not an unreasonable number...), which results in an error. To bypass the error, increasing `--maxModelSnps` flag to 2000000, at the expense of computation and potential poor convergence.)
+* Like SUGEN, requires a header line in the pheno files, with the first two columns being FID and IID.
+* By default looks for rsIDs in bed file for pulling out LD scores. Use flag `--LDscoresMatchBp` when bim file does not contain rsIDs.
 
 
