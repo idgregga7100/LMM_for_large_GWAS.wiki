@@ -52,3 +52,7 @@ Before running REGENIE commands, must load conda env with above activate command
 * need different flags for binary/cat traits
 * takes a RIDICULOUS amount of memory and seemed ot get hung up on the server unless lowmem setting specified
 * so --lowmem with --lowmem-prefix flags to keep the memory load reasonable and not clogging up the server. --bsize is how much step 1 splits up the snps to do calculations in blocks. the documentation example code has it set to 100, i increased it to 1000 along with lowmem. for the future, would be helpful to test different bsizes to see how that affects runtime/memory, but for this project that would take too  much time
+
+## Results output:
+
+Column names of results: CHROM GENPOS ID ALLELE0 ALLELE1 A1FREQ N TEST BETA SE CHISQ LOG10P EXTRA
