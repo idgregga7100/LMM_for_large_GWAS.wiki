@@ -24,6 +24,13 @@ Now the SUGEN script can be called at:
 
 annoying note! SUGEN doesn't have a --help flag
 
+### ERROR that seems unsurpassable
+```
+ERROR: Variable 'TRAIT' in the model does not appear on header line of input data file, which has column names: {'FID IID TRAIT'}
+ERROR in Parsing arguments: Unable to parse model.
+```
+as far as i can tell, yes "TRAIT" does appear on the header line of my pheno file. it literally printed the header line and it's there. opened an issue on the sugen github. cannot find available code from papers who used sugen
+
 ## Usage notes
 * first of all: doesn't take plink. how dare they
 * no --help flag. what are we barbarians
