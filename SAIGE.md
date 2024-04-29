@@ -39,10 +39,32 @@ SAIGE is an R package that runs GWAS in two separate steps. The first step fits 
 
 There are many flags to choose from (almost overwhelmingly so) for both steps.
 
-#### Step 1
+#### Step 1 Parameters
 * For **binary traits**, fits a null logistic mixed model (use `--traitType=binary`)
 * For **quantitative traits**, fits a null linear mixed model (use `--traitType=quantitative` and `--invNormalize=TRUE`)
-* Covariates
+* Inputs
+    * ~~Sparse GRM files~~ (optional)
+    * Genotypes for constructing full GRM (otherwise optional?)
+        * Accepts PLINK files using prefix (`--plinkFile=`)
+    * Phenotype file
+        * specify file `--phenoFile=`
+        * specify name of column containing phenotype `--phenoCol=`
+        * specify name of column containing sample ids `--sampleIDColinphenoFile=`
+* Covariates (in phenotype file)
+    * Tool includes covariates as offset by default. List all covariate columns with `--covarColList=` and any that are categorical again with `--qCovarColList=`
+    * To deactivate inclusion of covariates, use `--isCovariateOffset=FALSE` which will require more computation time (We went this route.) 
+* Output prefix `--outputPrefix=`
+* Number of threads `--nThreads=`
+* compute an estimate of variance ratio to save time in step 2 with `--IsOverwriteVarianceRatioFile=TRUE`
+* many others...
+
+#### Step 1 Output
+
+* model file (.rda) that is input for step 2
+* variance ratio file (.varianceRatio.txt) also input into step 2
+
+#### Step 2 Parameters
+
 
 
 
