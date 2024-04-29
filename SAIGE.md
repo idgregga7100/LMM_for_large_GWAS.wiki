@@ -65,6 +65,59 @@ There are many flags to choose from (almost overwhelmingly so) for both steps.
 
 #### Step 2 Parameters
 
+SAIGE uses saddle point approximation to account for case-control imbalance
+
+* Inputs
+    * accepts BGEN, PLINK, VCF, SAV
+        * for PLINK input, use `--bedFile=`, `--bimFile=`, `--famFile=`, `--AlleleOrder=` (why separate if step 1 is not?)
+    * inputs from step 1
+        * full (or sparse) model (.rda) with `--GMMATmodelFile=`
+        * variance ratio (.varianceRatio.txt) with `--varianceRatioFile=`
+* By default, computes for one chromosome at a time, so genotype file should contain only 1 chromosome. Use `--LOCO=TRUE` (default) and specify `--chrom=`. Highly recommended to avoid proximal contamination...
+    * To deactivate and analyze all chromosomes, use `--LOCO=FALSE` (We did!)
+* Output specified with `--SAIGEOutputFile=`
+* `minMAF=0`
+* `minMAC=20`
+* Firth's Bias-Reduced Logistic Regression to estimate effect size more accurately
+    * `--is_Firth_beta=True` and `--pCutoffforFirth=0.05`
+* Option to include more details in output with `--is_output_moreDetails=TRUE`
+* And more...
+
+#### Step 2 Outputs
+
+* index for output file (vcf.txt.index) in case an unfinished analysis needs to be continued
+* association test results (vcd.txt)
+    * CHR
+    * POS
+    * MarkerID
+    * Allele1
+    * Allele2
+    * AC_Allele2
+    * AF_Allele2
+    * MissingRate
+    * BETA
+    * SE
+    * Tstat
+    * var
+    * p.value
+    * p.value.NA
+    * Is.SPA.converge
+    * BETA_c
+    * SE_c
+    * Tstat_c
+    * var_c
+    * p.value_c
+    * p.value.NA_c
+    * AF_caseVec
+    * AF_ctrlVec
+    * N_caseVec
+    * N_ctrlVec
+    * N_case_hom
+    * N_case_het
+    * N_ctrl_hom
+    * N_ctrl_het
+    * (optional additional details for binary) homN_Allele2_cases, hetN_Allele2_cases, homN_Allele2_ctrls, hetN_Allele2_ctrls
+
 
 
 
