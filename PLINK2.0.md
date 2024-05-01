@@ -59,6 +59,14 @@ plink2 \
   --keep list_of_individuals_to_keep.ph \ 
   --pfile genotype vzs \
   --pheno phenotype.phe.gz \
+  --pheno-quantile-normalize \
+  --chr 1-22,X,XY,Y,MT \
+  --covar covariates.phe \
+  --covar-name age sex PC1-PC10 \
+  --covar-variance-standardize \
+  --extract variants_of_interest.txt \
+  --glm skip-invalid-pheno first-fallback hid-covar omit ref
+
   
 
 
