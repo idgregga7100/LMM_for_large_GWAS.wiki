@@ -69,7 +69,7 @@ plink2 \
 ```
 
 ### Usability Notes
-There is tons of documentation concerning plink2.0, with notes on general usage, standard data input, input filtering, main functions and flags, distributed computation, command-line help, miscellaneous concerns, errors and warnings, output files, order of operations, and developer information. 
+There is tons of documentation concerning plink2.0, with notes on general usage, standard data input, input filtering, main functions and flags, distributed computation, command-line help, miscellaneous concerns, errors and warnings, output files, order of operations, and developer information. This information can be viewed on PLINK's homepage [here](https://www.cog-genomics.org/plink/2.0/). 
 
   
 
