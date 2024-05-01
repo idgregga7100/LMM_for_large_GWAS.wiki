@@ -86,7 +86,7 @@ SAIGE uses saddle point approximation to account for case-control imbalance
 #### Step 2 Outputs
 
 * index for output file (vcf.txt.index) in case an unfinished analysis needs to be continued
-* association test results (vcd.txt)
+* association test results (vcf.txt)
     * CHR
     * POS
     * MarkerID
