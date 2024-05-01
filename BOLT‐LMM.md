@@ -23,21 +23,17 @@ BOLT-LMM_v2.4.1/bolt -h
 
 # Notes on usage
 
-## Overview:
 Citation:
 Loh P-R, Tucker G, Bulik-Sullivan BK, Vilhjálmsson BJ, Finucane HK, Salem RM, Chasman DI, Ridker PM, Neale BM, Berger B, Patterson N, and Price AL. Efficient Bayesian mixed model analysis increases association power in large cohorts. Nature Genetics, 2015.
 
-From the manual (emphasis added):
-> The BOLT-LMM software package currently consists of two main algorithms, the BOLT-LMM algorithm for mixed model association testing, and the BOLT-REML algorithm for variance components analysis (i.e., partitioning of SNP-heritability and estimation of genetic correlations).
-> 
-> We recommend BOLT-LMM for analyses of human genetic data sets containing ***more than 5,000 samples***. The algorithms used in BOLT-LMM rely on approximations that hold only at large sample sizes and have been tested only in human data sets. For analyses of fewer than 5,000 samples, we recommend the GCTA or GEMMA software.
-> 
-> We also note that BOLT-LMM association test statistics are ***valid for quantitative traits and for (reasonably) balanced case-control traits***. For unbalanced case-control traits, we recommend the SAIGE software (see section [11](https://alkesgroup.broadinstitute.org/BOLT-LMM/BOLT-LMM_manual.html#x1-5400011) for a full discussion).
+For additional details, see the manual: https://alkesgroup.broadinstitute.org/BOLT-LMM/BOLT-LMM_manual.html#x1-5800013
+
+The BOLT-LMM software package includes two main algorithms, BOLT-LMM for mixed model association testing and the BOLT_REML for variance components analysis (not used here). Based on the assumptions and approximations used in the model, the developers recommend using BOLT-LMM for data sets larger than 5,000 samples in the analysis of quantitative traits or reasonably balanced case-control traits. (For <5000 samples, they recommend GCTA or GEMMA. For unbalanced case-control traits, they recommend SAIGE.)
 
 ## Basic Usage:
 To get the basic help menu, run `./bolt -h` and for advanced run `./bolt --helpFull`.
 
-A minimal BOLT-LMM invocation looks like:
+A minimal BOLT-LMM command looks like:
 ```
 ./bolt --bfile=geno --phenoFile=pheno.txt --phenoCol=phenoName --lmm --LDscoresFile=tables/LDSCORE.1000G_EUR.tab.gz --statsFile=stats.tab
 ```
@@ -63,9 +59,10 @@ Runtime typically scales with MN^1.5.
 
 ### Specific to association analysis (BOLT-LMM)
 
-BOLT-LMM computes two association statistics, χ2 BOLT-LMM and χ2 BOLT-LMM-inf
-1) BOLT-LMM: Association test on residuals from Bayesian modeling using a mixture-of-normals prior on SNP effect sizes. This approach can fit “non-infinitesimal” traits with loci having moderate to large effects, allowing increased association power.
-2) BOLT-LMM-inf: Standard (infinitesimal) mixed model association. This statistic approximates the standard approach used by eigendecomposition-based software.
+BOLT-LMM computes two association statistics, χ2 BOLT-LMM and χ2 BOLT-LMM-inf. From the manual:
+
+> 1) BOLT-LMM: Association test on residuals from Bayesian modeling using a mixture-of-normals prior on SNP effect sizes. This approach can fit “non-infinitesimal” traits with loci having moderate to large effects, allowing increased association power.
+> 2) BOLT-LMM-inf: Standard (infinitesimal) mixed model association. This statistic approximates the standard approach used by eigendecomposition-based software.
 
 * Mixed model options
     * `--lmm`: Performs default BOLT-LMM analysis, which consists of (1a) estimating heritability parameters, (1b) computing the BOLT-LMM-inf statistic, (2a) estimating Gaussian mixture parameters, and (2b) computing the BOLT-LMM statistic only if an increase in power is expected. If BOLT-LMM determines based on cross-validation that the non-infinitesimal model is likely to yield no increase in power, the BOLT-LMM (Bayesian) mixed model statistic is not computed.
@@ -95,7 +92,7 @@ BOLT-LMM association statistics are output in a tab-delimited` --statsFile` file
 
 Optional additional output. To output chi-square statistics for all association tests (including standard linear regression), set the `--verboseStats` flag.
 
-Estimation of odds ratios
+Estimation of odds ratios, from the manual:
 
 > Because BOLT-LMM still uses a linear model (rather than a logistic model) when analyzing case-control traits, a transformation is required in order to convert SNP effect size estimates (“betas”) on the quantitative scale to traditional odds ratios. A reasonable approximation is:
 > 
