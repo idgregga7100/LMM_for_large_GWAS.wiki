@@ -66,6 +66,10 @@ plink2 \
   --covar-variance-standardize \
   --extract variants_of_interest.txt \
   --glm skip-invalid-pheno first-fallback hid-covar omit ref
+```
+
+### Usability Notes
+There is tons of documentation concerning plink2.0, with notes on general usage, standard data input, input filtering, main functions and flags, distributed computation, command-line help, miscellaneous concerns, errors and warnings, output files, order of operations, and developer information. 
 
   
 
